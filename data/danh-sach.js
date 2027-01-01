@@ -1,6 +1,13 @@
 NM.nhanDanhSach({
-  "macDinh": "thuy-trang",
+  "macDinh": "emma",
   "nguoi": [
-    { "ma": "thuy-trang", "ten": "Thùy Trang" }
+    {
+      "ma": "thuy-trang",
+      "ten": "Thùy Trang"
+    },
+    {
+      "ma": "emma",
+      "ten": "Emma"
+    }
   ]
 });

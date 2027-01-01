@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Soạn thư năm mới</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%8F%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body>
+<header class="dau-trang"><h1>Soạn thư năm mới</h1><p>Nhập tên, lá thư và 5 tấm ảnh, rồi bấm đăng. Mỗi người có một đường link riêng.</p></header>
+
+<div class="bo-cuc">
+  <main>
+    <details class="o ket-noi" id="oKetNoi" open>
+      <summary><span>Kết nối GitHub</span><b id="ttKetNoi">Chưa kết nối</b></summary>
+      <form id="fKetNoi">
+        <div class="doi">
+          <label>Tên tài khoản GitHub<input id="chu" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>
+          <label>Tên repo<input id="kho" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>
+        </div>
+        <label>Mã token<input id="token" type="password" autocomplete="off" spellcheck="false" required>
+          <small>Tạo tại <a href="https://github.com/settings/personal-access-tokens/new?name=Web+nam+moi&amp;contents=write" target="_blank" rel="noopener">trang token của GitHub</a>: chọn đúng repo này, mục Contents đặt thành Read and write. Token chỉ nằm trong trình duyệt của bạn.</small></label>
+        <label class="tich"><input type="checkbox" id="nho"> Nhớ token trên máy này (chỉ bật nếu là máy riêng)</label>
+        <div class="hang"><button class="chinh" id="nutKetNoi">Kết nối</button><button type="button" id="nutQuen" hidden>Ngắt kết nối và xóa token</button></div>
+        <p class="bao" id="baoKetNoi" role="status"></p>
+      </form>
+    </details>
+
+    <section class="o" id="oNguoi" hidden>
+      <div class="tieu-de"><h2>Những người đã có thư</h2><button type="button" id="nutMoi">Viết cho người mới</button></div>
+      <ul id="dsNguoi"></ul>
+    </section>
+
+    <form class="o" id="fThu" novalidate>
+      <h2 id="tdThu">Thư gửi Thùy Trang</h2>
+      <div class="doi lech">
+        <label>Tên người nhận<input id="ten" maxlength="40" required></label>
+        <label>Năm<input id="nam" inputmode="numeric" maxlength="4" required></label>
+      </div>
+      <label>Nội dung lá thư<textarea id="thu" rows="12" required></textarea><small>Để trống một dòng giữa các đoạn.</small></label>
+      <label>Ký tên<input id="ky" maxlength="40"></label>
+
+      <fieldset>
+        <legend>5 tấm ảnh</legend>
+        <p class="chu-thich">Ảnh đầu tiên là ảnh lớn ở đầu trang. Chạm vào gương mặt trong ảnh để web canh khung cho đúng.</p>
+        <div class="luoi" id="luoi"></div>
+        <label class="chon"><input type="file" id="tep" accept="image/*" multiple><span>Chọn ảnh từ máy (được chọn nhiều tấm một lúc)</span></label>
+      </fieldset>
+
+      <details class="phu"><summary>Lời chúc phía sau 4 tấm ảnh</summary><div id="oLoiChuc"></div></details>
+      <label class="tich"><input type="checkbox" id="macDinh" checked> Mở link gốc của web là thấy thư của người này</label>
+
+      <p class="bao" id="baoDang" role="status"></p>
+      <div class="hang"><button class="chinh to" id="nutDang">Đăng lên web</button></div>
+      <div class="xong" id="xong" hidden>
+        <p><b id="xongChu"></b></p>
+        <div class="link"><input id="link" readonly aria-label="Đường link để gửi"><button type="button" id="chepLink">Chép link</button></div>
+        <a id="moLink" target="_blank" rel="noopener">Mở xem thử</a>
+      </div>
+    </form>
+  </main>
+
+  <aside>
+    <div class="may-dt"><iframe id="xem" title="Xem trước" src="index.html?xem-truoc"></iframe></div>
+    <button type="button" id="xemLai">Xem lại từ phong thư</button>
+  </aside>
+</div>
+<script src="assets/admin.js"></script>
+</body>
+</html>

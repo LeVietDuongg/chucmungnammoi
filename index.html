@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FF4F93">
+<meta name="robots" content="noindex, nofollow">
+<title>Có một lá thư năm mới</title>
+<meta name="description" content="Chạm vào phong thư để mở.">
+<meta property="og:title" content="Có một lá thư năm mới gửi bạn 💌">
+<meta property="og:description" content="Chạm vào phong thư để mở.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%A7%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/phudu-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="khoa">
+
+<!-- Hoa cắt giấy dùng chung -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mai" viewBox="-50 -50 100 100">
+    <g fill="#FFC21A"><path id="cm" d="M0 0C-20-9-23-36 0-46C23-36 20-9 0 0Z"/><use href="#cm" transform="rotate(72)"/><use href="#cm" transform="rotate(144)"/><use href="#cm" transform="rotate(216)"/><use href="#cm" transform="rotate(288)"/></g>
+    <g stroke="#E3202B" stroke-width="2.4" stroke-linecap="round"><path d="M0 0V-19M0 0L18-6M0 0L11 15M0 0L-11 15M0 0L-18-6"/></g>
+    <circle r="6.5" fill="#E3202B"/>
+  </symbol>
+  <symbol id="dao" viewBox="-50 -50 100 100">
+    <g fill="#FF8FBB"><path id="cd" d="M0 0C-24-8-25-35-9-46L0-38L9-46C25-35 24-8 0 0Z"/><use href="#cd" transform="rotate(72)"/><use href="#cd" transform="rotate(144)"/><use href="#cd" transform="rotate(216)"/><use href="#cd" transform="rotate(288)"/></g>
+    <g stroke="#C4115A" stroke-width="2.4" stroke-linecap="round"><path d="M0 0V-21M0 0L20-6M0 0L12 17M0 0L-12 17M0 0L-20-6"/></g>
+    <circle r="6.5" fill="#FFC21A"/>
+  </symbol>
+  <symbol id="la" viewBox="0 0 60 30"><path d="M0 15C14-4 42-4 60 15C42 34 14 34 0 15Z" fill="#00A06A"/><path d="M6 15H50" stroke="#005C45" stroke-width="2"/></symbol>
+</svg>
+
+<audio id="nhac" src="assets/nhac.mp3" preload="auto" loop></audio>
+<button class="nut-nhac" id="nutNhac" type="button" aria-pressed="false" hidden>
+  <span class="song" aria-hidden="true"><i></i><i></i><i></i></span><span id="nhanNhac">Bật nhạc</span>
+</button>
+
+<!-- ============ PHONG THƯ ============ -->
+<div class="cong" id="cong">
+  <svg class="hoa h1" aria-hidden="true"><use href="#mai"/></svg>
+  <svg class="hoa h2" aria-hidden="true"><use href="#dao"/></svg>
+  <svg class="hoa h3" aria-hidden="true"><use href="#mai"/></svg>
+  <svg class="hoa h4" aria-hidden="true"><use href="#dao"/></svg>
+  <svg class="hoa h5" aria-hidden="true"><use href="#dao"/></svg>
+
+  <button class="phong" id="phong" type="button" aria-label="Mở phong thư">
+    <span class="lung"></span>
+    <span class="to-thiep"><img id="anhThiep" alt=""></span>
+    <span class="mat">
+      <span class="nam-dung" aria-hidden="true"><b data-nam-dau>20</b><b data-nam-cuoi>27</b></span>
+      <svg class="m1" aria-hidden="true"><use href="#mai"/></svg>
+      <svg class="m2" aria-hidden="true"><use href="#dao"/></svg>
+      <svg class="m3" aria-hidden="true"><use href="#la"/></svg>
+      <svg class="m4" aria-hidden="true"><use href="#la"/></svg>
+      <span class="nhan"><small>Gửi</small><span class="vua" data-ten></span></span>
+    </span>
+    <span class="nap"><svg viewBox="0 0 300 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H300V34C262 30 244 62 214 62C196 62 190 124 150 124C110 124 104 62 86 62C56 62 38 30 0 34Z" fill="#C4101F"/><path d="M0 26C38 22 58 54 88 54C106 54 112 116 150 116C188 116 194 54 212 54C242 54 262 22 300 26" fill="none" stroke="#FFC21A" stroke-width="3" vector-effect="non-scaling-stroke"/></svg></span>
+    <svg class="dau" aria-hidden="true"><use href="#mai"/></svg>
+  </button>
+  <p class="moi" id="moi">Chạm vào phong thư để mở</p>
+</div>
+
+<main id="noiDung" inert>
+  <!-- ============ CHÀO NĂM MỚI ============ -->
+  <section class="chao" id="chao">
+    <div class="tia" aria-hidden="true"></div>
+    <div class="chao-chu"><h1>Chúc mừng <span>năm mới</span></h1></div>
+    <div class="san-khau">
+      <p class="so-nam" data-nam></p>
+      <div class="vom">
+        <div class="khung"><img data-anh="0" alt=""></div>
+        <svg class="v1" aria-hidden="true"><use href="#dao"/></svg>
+        <svg class="v2" aria-hidden="true"><use href="#mai"/></svg>
+        <svg class="v3" aria-hidden="true"><use href="#dao"/></svg>
+        <svg class="v4" aria-hidden="true"><use href="#la"/></svg>
+        <svg class="v5" aria-hidden="true"><use href="#mai"/></svg>
+      </div>
+      <p class="ruy-bang"><span class="vua" data-ten></span></p>
+    </div>
+  </section>
+
+  <!-- ============ LÁ THƯ ============ -->
+  <section class="thu" id="thu">
+    <article class="giay" id="giay">
+      <div class="tem" aria-hidden="true"><svg><use href="#mai"/></svg><b data-nam></b></div>
+      <h2>Gửi <span data-ten></span></h2>
+      <div class="loi" id="loi"></div>
+      <p class="ky" id="ky"></p>
+    </article>
+    <div class="tui" aria-hidden="true">
+      <svg viewBox="0 0 700 260" preserveAspectRatio="none"><path d="M0 0L350 130L700 0V260H0Z" fill="#E3202B"/><path d="M0 14L350 144L700 14" fill="none" stroke="#FFC21A" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>
+      <svg class="t1"><use href="#dao"/></svg><svg class="t2"><use href="#mai"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ ẢNH VÀ LỜI CHÚC ============ -->
+  <section class="anh" id="anh">
+    <div class="canh" id="canh" aria-hidden="true"></div>
+    <h2>Chạm vào từng tấm ảnh, phía sau có lời chúc</h2>
+    <div class="day" id="day" tabindex="0" aria-label="Bốn tấm ảnh"></div>
+  </section>
+
+  <!-- ============ PHÁO HOA ============ -->
+  <section class="dem" id="dem">
+    <canvas id="phao" aria-hidden="true"></canvas>
+    <div class="dem-chu">
+      <h2><span data-nam></span> rực rỡ nha, <span data-ten></span>!</h2>
+      <p>Chạm vào bầu trời để bắn pháo hoa</p>
+      <button type="button" id="docLai">Đọc lại lá thư</button>
+    </div>
+    <div class="may" aria-hidden="true"><i></i><i></i><i></i></div>
+  </section>
+</main>
+
+<canvas id="giayMau" aria-hidden="true"></canvas>
+<p class="loi-tai" id="loiTai" role="alert" hidden></p>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

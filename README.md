@@ -5,7 +5,7 @@
 - `data/`: nội dung và ảnh của từng người, trang soạn thư tự ghi vào đây
 - `assets/nhac.mp3`: nhạc nền, muốn đổi bài thì chép đè tệp mới cùng tên
 
-Xem thử trên máy: bấm đúp vào `index.html`. 
+Xem thử trên máy: bấm đúp vào `index.html`.
 
 ## 1. Đưa code lên GitHub
 

@@ -37,5 +37,5 @@ NM.nhanThiep({
       "y": 40
     }
   ],
-  "capNhat": "mydarx4u"
+  "capNhat": "mydatf3a"
 });
